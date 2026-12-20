@@ -164,6 +164,7 @@ export default class PowerMenuExtension extends Extension {
 		this._options.forEach((option, index) => {
 			const itemButton = new St.Button({
 				style_class: 'option-item',
+				x_expand: true,
 				x_align: Clutter.ActorAlign.FILL,
 				y_align: Clutter.ActorAlign.CENTER,
 				reactive: true,
@@ -174,19 +175,23 @@ export default class PowerMenuExtension extends Extension {
 			const itemBox = new St.BoxLayout({
 				orientation: Clutter.Orientation.HORIZONTAL,
 				y_align: Clutter.ActorAlign.CENTER,
+				x_expand: true,
+				x_align: Clutter.ActorAlign.FILL,
 			});
 
 			const icon = new St.Icon({
 				icon_name: option.icon,
 				style_class: 'option-icon',
-				icon_size: 24
+				icon_size: 24,
+				x_align: Clutter.ActorAlign.CENTER,
+				y_align: Clutter.ActorAlign.CENTER,
 			});
-
-			icon.set_style('margin-right: 15px; margin-left: 15px;');
 
 			const label = new St.Label({
 				text: option.name,
-				y_align: Clutter.ActorAlign.CENTER
+				x_expand: true,
+				x_align: Clutter.ActorAlign.START,
+				y_align: Clutter.ActorAlign.CENTER,
 			});
 
 			itemBox.add_child(icon);
