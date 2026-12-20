@@ -17,12 +17,17 @@
 }
 
 .option-item {
-    padding: 12px;
-    margin: 8px 10px;
+    padding: 12px 18px;
+    margin: 6px 10px;
     border-radius: 8px;
     border: 1px solid transparent;
-    min-width: 190px;
+    min-width: 220px;
     font-size: 1.15em;
+}
+
+.option-item .option-icon {
+    margin-right: 14px;
+    min-width: 24px; /* keeps all icon columns identical even if a symbolic icon has odd aspect ratio */
 }
 
 .option-item-selected {
