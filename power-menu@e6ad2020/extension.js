@@ -174,9 +174,10 @@ export default class PowerMenuExtension extends Extension {
 
 			const itemBox = new St.BoxLayout({
 				orientation: Clutter.Orientation.HORIZONTAL,
-				y_align: Clutter.ActorAlign.CENTER,
+				style_class: 'option-item-box',
 				x_expand: true,
 				x_align: Clutter.ActorAlign.FILL,
+				y_align: Clutter.ActorAlign.CENTER,
 			});
 
 			const icon = new St.Icon({
