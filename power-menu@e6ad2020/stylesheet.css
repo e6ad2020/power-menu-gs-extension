@@ -1,7 +1,6 @@
 .power-menu {
     border-radius: 12px;
     padding: 20px;
-    text-align: center;
     min-width: 400px;
 }
 
@@ -13,16 +12,25 @@
 .header-label {
     font-size: 1.2em;
     font-weight: 800;
+    text-align: center;
     margin-bottom: 20px;
 }
 
+.option-item-box {
+    spacing: 14px;
+}
+
 .option-item {
-    padding: 12px;
-    margin: 8px 10px;
+    padding: 12px 18px;
+    margin: 6px 10px;
     border-radius: 8px;
     border: 1px solid transparent;
-    min-width: 190px;
+    min-width: 220px;
     font-size: 1.15em;
+}
+
+.option-item .option-icon {
+    min-width: 24px; /* keeps all icon columns identical even if a symbolic icon has odd aspect ratio */
 }
 
 .option-item-selected {
