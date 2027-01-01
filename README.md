@@ -140,6 +140,13 @@ Thanks to everyone who helped make this extension better!
       <sub>Contributor</sub>
     </td>
     <td align="center" width="120">
+      <a href="https://github.com/one-dhiraj">
+        <img src="https://images.weserv.nl/?url=github.com/one-dhiraj.png&w=128&h=128&fit=cover&mask=circle" width="64" height="64" alt="one-dhiraj"><br>
+        <b>one-dhiraj</b>
+      </a><br>
+      <sub>Contributor</sub>
+    </td>
+    <td align="center" width="120">
       <a href="https://github.com/PublisherName">
         <img src="https://images.weserv.nl/?url=github.com/PublisherName.png&w=128&h=128&fit=cover&mask=circle" width="64" height="64" alt="PublisherName"><br>
         <b>PublisherName</b>
